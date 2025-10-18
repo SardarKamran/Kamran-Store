@@ -1,0 +1,42 @@
+
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Loom & Co. - Minimal Fashion</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="/styles.css" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Loom & Co.</div>
+    <div class="search-cart">
+      <input id="search" placeholder="Search products..." />
+      <button id="view-cart">Cart (<span id="cart-count">0</span>)</button>
+    </div>
+  </header>
+  <main>
+    <section id="hero">
+      <div class="hero-inner">
+        <h1>Minimal. Modern. You.</h1>
+        <p>Explore curated essentials — quality fabrics, timeless style.</p>
+      </div>
+    </section>
+    <section id="products" class="grid"></section>
+  </main>
+
+  <div id="cart-modal" class="modal hidden">
+    <div class="modal-content">
+      <h3>Your Cart</h3>
+      <div id="cart-items"></div>
+      <div class="cart-total">Total: $<span id="cart-total">0.00</span></div>
+      <div class="modal-actions">
+        <button id="checkout">Checkout</button>
+        <button id="close-cart">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
